@@ -130,7 +130,7 @@
 - ⏱️ **Distributed Job Scheduling:** Celery Beat background cron jobs with exponential backoff retries for automated reminders.
 
 <p>
-  <a href="https://caseflow-frontend.onrender.com/login" target="_blank">
+  <a href="https://caseflow-frontend-seven.vercel.app/login" target="_blank">
     <img src="https://img.shields.io/badge/Live_Demo-00C7B7?style=flat-square&logo=render&logoColor=white" alt="Live Demo" />
   </a>
 </p>
